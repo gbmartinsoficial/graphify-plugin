@@ -1,0 +1,17 @@
+{
+  "name": "sales-ai-plugins",
+  "owner": {
+    "name": "Sales AI"
+  },
+  "plugins": [
+    {
+      "name": "graphify",
+      "source": "./",
+      "description": "Turn any folder of code, docs, papers, images, or video into a persistent, queryable knowledge graph with community detection, god nodes, and query/path/explain tools.",
+      "version": "0.9.8",
+      "author": {
+        "name": "Sales AI"
+      }
+    }
+  ]
+}
